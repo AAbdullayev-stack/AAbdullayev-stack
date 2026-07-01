@@ -21,7 +21,3 @@ Full-stack Developer | React • TypeScript • Node.js • Python • Flutter |
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 📊 GitHub Stats
-
-![Abrorbek's GitHub stats](https://github-readme-stats.vercel.app/api?username=AAbdullayev-stack&show_icons=true&theme=dark)
